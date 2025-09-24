@@ -9,7 +9,7 @@ class MousePadApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Phone MousePad',
+      title: 'Smart MousePad',
       theme: ThemeData.dark(),
       home: MousePadHome(),
       debugShowCheckedModeBanner: false,
@@ -24,7 +24,7 @@ class MousePadHome extends StatefulWidget {
 
 class _MousePadHomeState extends State<MousePadHome> {
   final TextEditingController _ipController =
-      TextEditingController(text: 'ws://10.178.193.237:5000'); // adjust to your hotspot IP
+      TextEditingController(text: 'ws://192.168.51.80:5000'); // adjust to your hotspot IP
   IOWebSocketChannel? _channel;
   bool _connected = false;
 
@@ -89,7 +89,7 @@ class _MousePadHomeState extends State<MousePadHome> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Phone MousePad'),
+        title: const Text('Smart MousePad'),
         actions: [Padding(padding: const EdgeInsets.symmetric(horizontal: 8.0), child: Icon(Icons.circle, color: connectColor))],
       ),
       body: Column(
