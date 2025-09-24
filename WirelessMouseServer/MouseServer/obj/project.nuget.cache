@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "pPSxCIbOZlI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Varad\\Desktop\\WM\\WirelessMouseServer\\MouseServer\\MouseServer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Varad\\.nuget\\packages\\fleck\\1.2.0\\fleck.1.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}

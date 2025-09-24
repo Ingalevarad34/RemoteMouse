@@ -1,0 +1,14 @@
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\obj\Debug\net7.0-windows\MouseServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\obj\Debug\net7.0-windows\MouseServer.AssemblyInfoInputs.cache
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\obj\Debug\net7.0-windows\MouseServer.AssemblyInfo.cs
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\obj\Debug\net7.0-windows\MouseServer.csproj.CoreCompileInputs.cache
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\bin\Debug\net7.0-windows\MouseServer.exe
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\bin\Debug\net7.0-windows\MouseServer.deps.json
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\bin\Debug\net7.0-windows\MouseServer.runtimeconfig.json
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\bin\Debug\net7.0-windows\MouseServer.dll
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\bin\Debug\net7.0-windows\MouseServer.pdb
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\obj\Debug\net7.0-windows\MouseServer.dll
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\obj\Debug\net7.0-windows\refint\MouseServer.dll
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\obj\Debug\net7.0-windows\MouseServer.pdb
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\obj\Debug\net7.0-windows\MouseServer.genruntimeconfig.cache
+C:\Users\Varad\Desktop\WirelessMouseServer\MouseServer\obj\Debug\net7.0-windows\ref\MouseServer.dll
